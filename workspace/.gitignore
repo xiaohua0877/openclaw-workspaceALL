@@ -1,0 +1,59 @@
+# 系统文件
+.DS_Store
+.learnings/
+.openclaw/
+.clawhub/
+session-delivery-queue/
+plugin-skills/
+
+# 临时文件
+tmp/
+*.tmp
+*.log
+
+# 敏感信息（密码、API密钥等）
+credentials/
+*.secret
+*.key
+*.pem
+
+# 大型二进制文件
+*.zip
+*.tar.gz
+*.dmg
+*.iso
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+
+# 输出文件（可选，根据需要决定是否忽略）
+# output/
+
+# 内存文件（包含个人偏好和上下文，敏感信息）
+memory/*.md
+
+# 技能配置（包含API密钥等敏感信息）
+skills/*/config.json
+skills/*/credentials.*
+skills/*.secret
+
+# 股票数据（包含财务敏感信息）
+04_stock_data/
+
+# OSBOT整理完成（包含原始监控数据）
+OSBOT_整理完成/

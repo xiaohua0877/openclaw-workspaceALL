@@ -1,0 +1,10 @@
+{
+    "check_time": "2026-03-10 10:01:28 CST",
+    "check_num": 1,
+    "project_root": "/Users/wilder.xuxiaohua/.openclaw/workspace/projects/wechat-rss-phase1",
+    "output_dir": "/Users/wilder.xuxiaohua/.openclaw/workspace/projects/wechat-rss-phase1/output",
+    "docs_count": 6,
+    "output_count": 3,
+    "git_status": "?? logs/;?? output/status.json;",
+    "log_file": "/Users/wilder.xuxiaohua/.openclaw/workspace/projects/wechat-rss-phase1/logs/hourly_check_2026-03-10.log"
+}
